@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "src/server.js",
   "scripts": {
-    "dev": "node src/server.js",
+    "dev": "node init && node src/server.js",
     "seed": "node prisma/seed.js && node prisma/seedCustomer.js && node prisma/seedStaff.js",
     "test": "jest"
   },
